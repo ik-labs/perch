@@ -3,21 +3,22 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.165</title>
-            <pubDate>Sun, 29 Nov 2026 13:12:51 +0530</pubDate>
-            <sparkle:version>199</sparkle:version>
-            <sparkle:shortVersionString>0.5.165</sparkle:shortVersionString>
+            <title>0.5.166</title>
+            <pubDate>Sun, 29 Nov 2026 14:11:32 +0530</pubDate>
+            <sparkle:version>200</sparkle:version>
+            <sparkle:shortVersionString>0.5.166</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Fixed
-- **A new session's first message shows on your iPhone in about a second.**
-  When you sent the first reply to a brand-new session from your phone or a
-  Mac notification, it could take up to 30 seconds to appear, because Perch
-  only looked for the new conversation every 30 seconds. It now looks again
-  right away. A first message typed straight into the terminal can still take
-  a little longer.
+- **A Perch Pro key bought in the TestFlight app now says it's a test key.**
+  Before, a released Mac told you to check it for typos. Test keys only work
+  with development builds; a released Mac still doesn't accept them.
+- **Alerts no longer arrive twice after your iPhone switches between the App
+  Store and TestFlight builds.** The Mac now drops the phone's old
+  registration. This takes effect once your iPhone has the next Perch update
+  too.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.165/Perch-0.5.165.zip" length="37575960" type="application/octet-stream" sparkle:edSignature="3vSX+fhOtyp1/OsJ0d9FcZ21z6RZiYTcRQtZOxu1AdQTr5YvGszw2+zoFrvnVsxtOOUua/OK158J4LYujNn5DQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.166/Perch-0.5.166.zip" length="37606008" type="application/octet-stream" sparkle:edSignature="YvNuvVpmm+1/8INs4ffP9cDwvuIWWcj9HQIsKkh3Bu/Pt6pi+kBZVQ/xocYQdThSuJEdTqsep2CcrqPk1HK5CQ=="/>
         </item>
     </channel>
 </rss>
