@@ -3,27 +3,24 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.170</title>
-            <pubDate>Mon, 30 Nov 2026 16:53:53 +0530</pubDate>
-            <sparkle:version>204</sparkle:version>
-            <sparkle:shortVersionString>0.5.170</sparkle:shortVersionString>
+            <title>0.5.171</title>
+            <pubDate>Mon, 30 Nov 2026 17:55:52 +0530</pubDate>
+            <sparkle:version>205</sparkle:version>
+            <sparkle:shortVersionString>0.5.171</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Added
-- **You can reply to Antigravity from your iPhone when it runs in herdr.**
-  Perch types your reply only when Antigravity's prompt box is empty, and
-  leaves a half-typed message alone. While Antigravity is working, the reply
-  box is replaced by "It's working…"; reply again when the turn finishes.
-
-### Fixed
-- **Perch now sees Antigravity installed with Homebrew.** Sessions from the
-  Homebrew version didn't show up before.
-- **Licence checks are stricter about replies they can't read.** If the
-  licence server's reply about when your key expires is missing or unreadable,
-  Perch keeps your last confirmed licence for up to 7 days and checks again,
-  instead of guessing. Nothing changes for keys that check normally.
+            <description sparkle:format="markdown"><![CDATA[### Fixed
+- **"Usage running low" no longer repeats after an early usage reset.**
+  Requests that were already running when the reset happened still reported
+  the old figure, so the panel flickered back to it and the warning fired
+  again. Perch now ignores that old figure for a few minutes after a real drop.
+- **A finished Claude helper agent no longer stays "running" in the panel.**
+  Claude Code doesn't say when some helper agents finish, so their rows kept
+  spinning under an idle session. Perch now clears them when the session
+  reports the helper's result, and a child row stops spinning after 30 minutes
+  of silence.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.170/Perch-0.5.170.zip" length="38267251" type="application/octet-stream" sparkle:edSignature="xZCTk/Q7hm38kDw9jPG3pAOlxFj+emizPqZCxsJsLeaJNBUMXSTGk7IFm+rqMMLj6r0rr1t4TD+LxrgQ2E5CBQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.171/Perch-0.5.171.zip" length="38377013" type="application/octet-stream" sparkle:edSignature="e84DzRXgB7IuWZFqSXQaGOhLYfJ1T+kHsIPS90F+7InaIco/fEAwm74xnVThTgzq0ZDXMuOIag4O8AlCAa8+Cw=="/>
         </item>
     </channel>
 </rss>
