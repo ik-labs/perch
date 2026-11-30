@@ -3,20 +3,27 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.169</title>
-            <pubDate>Mon, 30 Nov 2026 14:55:26 +0530</pubDate>
-            <sparkle:version>203</sparkle:version>
-            <sparkle:shortVersionString>0.5.169</sparkle:shortVersionString>
+            <title>0.5.170</title>
+            <pubDate>Mon, 30 Nov 2026 16:53:53 +0530</pubDate>
+            <sparkle:version>204</sparkle:version>
+            <sparkle:shortVersionString>0.5.170</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Fixed
-- **When your Mac can't take a reply from your iPhone yet, the phone now says
-  why.** A reply sent while the agent is still working, or while it's waiting
-  on a permission prompt or a menu, used to say "the agent may have exited".
-  Now it says the agent is working or waiting, and nothing was sent. Until
-  your iPhone has the next Perch update, it says "The Mac refused it." instead.
+            <description sparkle:format="markdown"><![CDATA[### Added
+- **You can reply to Antigravity from your iPhone when it runs in herdr.**
+  Perch types your reply only when Antigravity's prompt box is empty, and
+  leaves a half-typed message alone. While Antigravity is working, the reply
+  box is replaced by "It's working…"; reply again when the turn finishes.
+
+### Fixed
+- **Perch now sees Antigravity installed with Homebrew.** Sessions from the
+  Homebrew version didn't show up before.
+- **Licence checks are stricter about replies they can't read.** If the
+  licence server's reply about when your key expires is missing or unreadable,
+  Perch keeps your last confirmed licence for up to 7 days and checks again,
+  instead of guessing. Nothing changes for keys that check normally.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.169/Perch-0.5.169.zip" length="38054706" type="application/octet-stream" sparkle:edSignature="oQZhXsMQWaugZvOGSRc+XmigapIhEvWqkXNGWeewB2cx59ONmc6Hs+9H7sQJZ9mYi+xJfxsyjULcr69u6jlLDQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.170/Perch-0.5.170.zip" length="38267251" type="application/octet-stream" sparkle:edSignature="xZCTk/Q7hm38kDw9jPG3pAOlxFj+emizPqZCxsJsLeaJNBUMXSTGk7IFm+rqMMLj6r0rr1t4TD+LxrgQ2E5CBQ=="/>
         </item>
     </channel>
 </rss>
