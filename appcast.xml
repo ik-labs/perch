@@ -3,24 +3,40 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.171</title>
-            <pubDate>Mon, 30 Nov 2026 17:55:52 +0530</pubDate>
-            <sparkle:version>205</sparkle:version>
-            <sparkle:shortVersionString>0.5.171</sparkle:shortVersionString>
+            <title>0.5.172</title>
+            <pubDate>Tue, 01 Dec 2026 08:50:05 +0530</pubDate>
+            <sparkle:version>206</sparkle:version>
+            <sparkle:shortVersionString>0.5.172</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Fixed
-- **"Usage running low" no longer repeats after an early usage reset.**
-  Requests that were already running when the reset happened still reported
-  the old figure, so the panel flickered back to it and the warning fired
-  again. Perch now ignores that old figure for a few minutes after a real drop.
-- **A finished Claude helper agent no longer stays "running" in the panel.**
-  Claude Code doesn't say when some helper agents finish, so their rows kept
-  spinning under an idle session. Perch now clears them when the session
-  reports the helper's result, and a child row stops spinning after 30 minutes
-  of silence.
+            <description sparkle:format="markdown"><![CDATA[### Added
+- **Provider outages now show on the menu bar icon, iPhone and watch**, not
+  only in the dropdown. Needs the iPhone app's next update for the phone and
+  watch.
+- **Claude spend limits from the status line.** If your Claude Code signs in
+  through a gateway with a spend limit, Perch shows how much of it is used and
+  when it resets.
+- **Claude usage credits and reset grants** from the detailed usage reading.
+- **Context size for Claude sessions without a status line**, read from the
+  session's transcript. It clears after a compaction until the next reply.
+
+### Changed
+- **An idle row that shows a title now says "Idle".** Before, an idle
+  Claude Desktop thread (or any titled row) showed only a faint ring and its
+  title, so nothing said it was inactive.
+- **Perch says why Claude's hooks aren't running** when a managed setting
+  turns them off, and names that setting.
+- **"No answer means denied"** when Claude Code is set to deny instead of
+  asking.
+
+### Fixed
+- **An MCP server's question stays on the row while it waits.** Claude's own
+  "needs your input" notification no longer replaces it after a few seconds,
+  and a request answered elsewhere no longer leaves the row stuck.
+- **Claude stats stay right when Claude's transcript clean-up trims old
+  history.**
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.171/Perch-0.5.171.zip" length="38377013" type="application/octet-stream" sparkle:edSignature="e84DzRXgB7IuWZFqSXQaGOhLYfJ1T+kHsIPS90F+7InaIco/fEAwm74xnVThTgzq0ZDXMuOIag4O8AlCAa8+Cw=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.172/Perch-0.5.172.zip" length="39330560" type="application/octet-stream" sparkle:edSignature="lajY0jyb/tArVQI/8DO5A3o25RQXVuep/5YOhynG25errQAid09NUDHeGD9n1Nn8eHdB7aaJzcNBhMBtlpq5Ag=="/>
         </item>
     </channel>
 </rss>
