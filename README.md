@@ -1,67 +1,58 @@
 <div align="center">
 
-# 🐦 Perch
+# Perch: Coding Agent Monitor
 
-**Watch every Claude Code and Codex session from your menu bar.**
+**A native macOS menu bar app that watches every AI coding agent on your Mac — and lets you answer them from your iPhone or Apple Watch.**
 
-Running several agents across terminals and projects? Perch shows which are working, which are waiting on you, and which are idle — so you stop shuffling between windows to find the one that's blocked.
+Claude Code · Codex · Cursor · Devin · OpenCode · Amp · Antigravity · Droid · Muse Code
 
-[**⬇ Download for macOS**](https://github.com/ik-labs/perch/releases/latest) · macOS 13+ · Apple silicon
+[**perch.run**](https://perch.run) · [**⬇ Download for macOS**](https://github.com/ik-labs/perch/releases/latest) · [Changelog](https://perch.run/changelog) · $29 one-time
 
 </div>
 
 ---
 
-## Screenshots
+Running several agents across terminals and projects? Perch shows which are working, which are waiting on you, and which are idle, with the one that's blocked at the top. When an agent stops for a permission or a question, you hear about it in the menu bar, as a Mac notification, and on your phone, and you can Allow, Deny or answer from any of them.
 
 <!--
-Drop the images into assets/ and uncomment. Capture them with the demo fleet
-(scripts/demo-fleet.sh) — it runs Perch against a sandboxed HOME with a fake fleet, so
-no real project names, commands, costs, or usage end up in a public image.
-
-| | |
-|:--:|:--:|
-| ![The fleet](assets/panel.png) | ![Needs you](assets/menubar.png) |
-| **Every session, grouped by what needs you** | **The menu bar tells you without opening anything** |
-| ![Approve from a notification](assets/notification.png) | ![The companion](assets/ios-fleet.png) |
-| **Approve a tool call without leaving your editor** | **Your fleet, in your pocket** |
+Screenshots: capture with the demo fleet (scripts/demo-fleet.sh in the app repo)
+so no real project names, commands, costs or usage end up in a public image.
 -->
-
-> _Screenshots landing shortly._
-
----
 
 ## What it does
 
-**Sees everything, without setup.** Every Claude Code and Codex session — running, waiting on you, idle, done — sorted so whatever's blocked floats to the top. Subagents nest under their parent. Task checklists show what the agent is actually working through.
+**Every session, without setup.** Every Claude Code, Codex, Cursor, Devin, OpenCode, Amp, Antigravity, Droid and Muse Code session on your Mac — running, waiting on you, idle, done — sorted so whatever is blocked floats to the top. Subagents nest under their parent, and task checklists show what each agent is working through.
 
-**Tells you what each agent is doing.** The live command, the in-progress task, the model (including 1M-context), reasoning effort, live context %, and cost.
+**What each agent is doing.** The live command, the current task, the model, context, cost and git branch, per session.
 
-**Answers agents without switching windows.** When an agent asks to run something, Perch's notification carries **Allow / Deny** — approve it without leaving what you're doing. Ignore it and your terminal prompts as usual; Perch never acts on its own.
+**Answer agents without switching windows.** Permission prompts and questions come with **Allow / Deny** in the menu bar and in the Mac notification. Ignore them and your terminal prompts as usual.
 
-**Follows you to your phone.** The [iOS companion](#iphone-companion) mirrors the fleet and alerts you when an agent needs you. On your own Wi-Fi it just works; add Tailscale and it follows you anywhere.
+**Your usage limits.** Your plan's 5-hour and weekly limits, with reset times, for the agents that have them.
 
-**Shows your limits.** Your 5-hour and 7-day usage, with reset timers — the numbers Claude Code only reports to its status line.
+**Jump to the exact pane.** Click a session and land in its terminal tab or split: Warp, iTerm2, Ghostty, Terminal.app, tmux, herdr and Rex.
 
-**Jumps to the terminal.** Click a session to bring its terminal to the front.
+## iPhone and Apple Watch companion
 
-**Gets out of the way.** Launch at login, pick your icon (bird, spark, the Claude logo, or the crab — mono or Claude orange), and a one-click **Remove Perch integration** when you're done.
+[Perch Companion](https://apps.apple.com/app/id6789181048) is free on the App Store (iOS 18 or later). Pair it once by scanning a QR code, then:
 
-## iPhone companion
+- **The whole fleet in your pocket**, with push alerts the moment an agent needs you.
+- **Allow or Deny from your iPhone or Apple Watch**, with your Mac locked.
+- **Works on your own Wi-Fi with nothing to set up**, and from anywhere through your own [Tailscale](https://tailscale.com) network.
+- **Optional Perch Pro** (in the iPhone app) adds the whole conversation and replying straight back into the session.
 
-Pair once by scanning a QR code. Then:
+## Guides
 
-- **The whole fleet in your pocket** — who's waiting, who's working, what each agent is doing.
-- **Push alerts when an agent needs you**, even with the app closed.
-- **On your own Wi-Fi: nothing to set up.** Your phone finds your Mac and connects directly. No account, no server, no Tailscale.
-- **Away from home: add [Tailscale](https://tailscale.com).** Install it on both devices and your phone reaches your Mac from anywhere — still a direct link between your own two devices, not through anyone's server.
-
-The companion is in TestFlight. [Ask for an invite](https://github.com/ik-labs/perch/discussions).
+- [Get notified when Claude Code needs your input](https://perch.run/get-notified)
+- [Approve Claude Code from your iPhone and Apple Watch](https://perch.run/approve-from-iphone)
+- [Run several Claude Code agents at once, and know which one needs you](https://perch.run/run-multiple-claude-code-agents)
+- [Claude Code waiting for approval while you're away?](https://perch.run/claude-code-waiting-for-approval)
+- [Claude Code notifications not working? Mac fixes](https://perch.run/claude-code-notifications-not-working)
 
 ## Requirements
 
 - macOS 13 (Ventura) or later, **Apple silicon**
-- [Claude Code](https://claude.com/claude-code) and/or [Codex](https://developers.openai.com/codex/cli/)
+- At least one of Claude Code, Codex, Cursor, Devin, OpenCode, Amp, Antigravity, Droid or Muse Code
+- For the companion: iOS 18 or later
 
 ## Install
 
@@ -71,7 +62,7 @@ The companion is in TestFlight. [Ask for an invite](https://github.com/ik-labs/p
 
 Signed and notarized by Apple (Developer ID: Inkryptis Labs LLP), so it opens with no Gatekeeper warnings. Perch keeps itself up to date after that — updates are signed and verified before they install.
 
-Perch is a paid app; you'll be asked for a licence key on first launch.
+Perch is a paid app: **$29 one-time** for one Mac, or $29 per seat for teams. [Buy a licence at perch.run](https://perch.run/#pricing); you'll be asked for the key on first launch. There is no trial yet, and if Perch doesn't fit your workflow we'll refund it.
 
 ## Privacy
 
