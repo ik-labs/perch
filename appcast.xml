@@ -3,29 +3,29 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.173</title>
-            <pubDate>Tue, 01 Dec 2026 12:14:31 +0530</pubDate>
-            <sparkle:version>207</sparkle:version>
-            <sparkle:shortVersionString>0.5.173</sparkle:shortVersionString>
+            <title>0.5.174</title>
+            <pubDate>Tue, 01 Dec 2026 13:53:48 +0530</pubDate>
+            <sparkle:version>208</sparkle:version>
+            <sparkle:shortVersionString>0.5.174</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Added
-- **Reply to a background Claude session** (one with no terminal) from the
-  Mac or the phone. Perch refuses when it can't be sure the reply is safe:
-  the session is busy or waiting on a prompt, its Claude is older than
-  2.1.285 or won't read, or the reply starts with `/` or `!`. The reason is
-  shown instead of the reply box.
-- **One alert instead of two (opt-in).** If you use Claude's own phone app,
-  Perch can tell Claude you're at the Mac so Claude skips its push. Turn it on
-  in Settings.
+- **End a background Claude session from the Mac.** Right-click a
+  background Claude session and choose "End Background Session…". It asks
+  first, and it's separate from Stop, which still ends only the current turn.
+  Claude keeps the conversation, so `claude attach` or `claude --resume` in a
+  terminal can open it again. Perch checks it's the exact session it recorded
+  before ending anything.
 
 ### Fixed
-- **Older Claude versions no longer throw away Perch's hooks.** A Claude
-  older than some of the hook events Perch registers rejected the whole
-  settings file, so its sessions went unseen. Perch now writes only the events
-  the oldest Claude on this Mac knows.
+- **Codex Desktop threads that ChatGPT.app holds open now show under "All",
+  as Idle.** Before, a thread vanished 30 minutes after its last message, and
+  an old thread you only clicked never showed at all.
+- **The phone says why a reply starting with `/` or `!` was refused.** It
+  used to say "remove line breaks". Needs the iPhone app's next update; older
+  phones say "The Mac refused it."
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.173/Perch-0.5.173.zip" length="39721520" type="application/octet-stream" sparkle:edSignature="DQ8mbdrvYxVcn29zL9+QF1EvYGP4SfnVzissP+od3B07PGlpqq4f/vMpoH3tEcdD8lt80V+fNKBllny2ooR/Ag=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.174/Perch-0.5.174.zip" length="39800770" type="application/octet-stream" sparkle:edSignature="yOXtskA9ytz4ZUmUnn4T0qqVcaKGCXG0JWL8tjcR8QmRX/MuG6QJW0oCnMs0/7xjkzF4wnE60VFnzjM1VIaUAA=="/>
         </item>
     </channel>
 </rss>
