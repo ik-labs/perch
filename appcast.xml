@@ -3,44 +3,49 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.175</title>
-            <pubDate>Tue, 01 Dec 2026 21:27:04 +0530</pubDate>
-            <sparkle:version>209</sparkle:version>
-            <sparkle:shortVersionString>0.5.175</sparkle:shortVersionString>
+            <title>0.5.176</title>
+            <pubDate>Wed, 02 Dec 2026 13:15:04 +0530</pubDate>
+            <sparkle:version>210</sparkle:version>
+            <sparkle:shortVersionString>0.5.176</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Added
-- **"Plan ready" for Codex Plan mode.** When a Plan-mode turn proposes a
-  plan, Perch says so, instead of a "finished" notification that read
-  `<proposed_plan>`.
-- **Lines changed on Codex rows.** A Codex row shows "+N −N" like Claude and
-  OpenCode rows, counted from the patches Codex applied.
-- **One usage strip per Codex account.** If you run Codex with more than one
-  `CODEX_HOME`, each signed-in account gets its own strip, named after its
-  folder (`.codex-work` shows as "work"). Before, a second account's usage
-  could show up in the main strip.
-- **Codex workspace credits and usage-limit resets.** The Codex usage strip
-  shows a workspace's monthly credit limit when it has one, and any usage
-  limit resets you hold, with their expiry.
-- **The phone and watch say how a Codex reply or Stop went.** They show
-  whether it went through Codex itself or was typed into a terminal, and say
-  "started" or "stopped" only when Codex confirms it. Needs the iPhone app's
+- **"Limits are back."** When a Claude or Codex usage limit refills, Perch
+  tells you, on the Mac and on a paired iPhone. Choose the 5-hour and weekly
+  limits separately in Settings, and whether to hear about it only after a
+  heavy cycle.
+- **Pace alerts, off by default.** "Burning fast" warns when you're on pace to
+  run out before the reset. "Use it or lose it" warns when a weekly or monthly
+  limit resets within a day with plenty left. Turn them on in Settings.
+- **A "Failed" alert.** When a Claude turn ends on an error, such as
+  "overloaded", Perch says so and draws the row red, instead of staying
+  silent. A new setting, "When an agent's turn fails", is on by default.
+- **Weekly-limit history in Stats.** See each past week of your Claude, Codex
+  and Devin weekly limits, and how often you hit it. Weeks Perch didn't see
+  the end of are marked as unknown, never guessed.
+- **Today in Stats.** Today's tokens split into input, output, reasoning and
+  cache, your cache hit rate, and for OpenCode, cost per active day and a
+  30-day pace.
+- **Copy a session as a hand-off brief.** Right-click a session and choose
+  Copy Hand-off Brief to get a short Markdown summary to paste into another
+  agent: folder, branch, goal, tasks, files edited, commands run and the last
+  reply.
+- **Per-iPhone alert choices.** Each iPhone can turn off the alert kinds it
+  doesn't want, and your Mac stops sending those to it. Needs the iPhone app's
   next update.
 
-### Fixed
-- **Codex replies and Stop work when Codex came with ChatGPT.app.** Perch
-  now finds the `codex` bundled inside ChatGPT.app, and Codex.app in
-  `~/Applications`.
-- **Codex hooks run when Perch sits at a path with a space.** Perch now
-  quotes such a path in `~/.codex/hooks.json`. Codex runs hooks through a
-  shell, so the bare path never ran, while Codex still listed it as trusted.
-- **Stop on a Codex session in tmux says "stopped" only when the turn
-  stopped.** If Codex ignored the key, for example with a remapped interrupt
-  key, Perch used to report it stopped anyway.
-- **Codex history shows web searches and MCP tool calls again.** Newer
-  Codex versions record them differently, and Perch had stopped showing them.
+### Changed
+- **Opening a session clears its "finished" alert everywhere.** Open it on the
+  Mac, the iPhone or the watch, and that session's "finished" and "failed"
+  alerts come down on your other devices too. A "needs you" alert stays until
+  you answer it.
+- **Phone alerts are grouped per session.** A busy session's new "finished"
+  replaces its last one, instead of piling up.
+- **For the iPhone app's next update:** widgets, Siri and Shortcuts,
+  hold-to-talk dictation in replies, a session's background commands, and a
+  clearer notification status in Settings.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.175/Perch-0.5.175.zip" length="29423339" type="application/octet-stream" sparkle:edSignature="oxd9tAlCONSSVgu4dkSqnB9NLAfqxqzxwg69JRlxyw9/leuF6UWLdXb7D8S2INvRlx6mABURsXiaskIY3yJQDw=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.176/Perch-0.5.176.zip" length="31501117" type="application/octet-stream" sparkle:edSignature="q8XSefLR5wq6pnouFG1+MAWlCqr/UNfHVRpX/BYNqhQvJS4JFyMFKeJ4fnuEZ9Msj8JxXjOyW0qI5nPiqL0IAQ=="/>
         </item>
     </channel>
 </rss>
