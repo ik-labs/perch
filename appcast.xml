@@ -3,56 +3,35 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.178</title>
-            <pubDate>Fri, 04 Dec 2026 15:07:04 +0530</pubDate>
-            <sparkle:version>212</sparkle:version>
-            <sparkle:shortVersionString>0.5.178</sparkle:shortVersionString>
+            <title>0.5.179</title>
+            <pubDate>Fri, 04 Dec 2026 20:37:26 +0530</pubDate>
+            <sparkle:version>213</sparkle:version>
+            <sparkle:shortVersionString>0.5.179</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Added
-- **A setup guide in one window.** First run is now one window with steps
-  down the side (Welcome, Alerts, Check agents, iPhone, Done) instead of
-  three pop-ups. "Check agents" shows, for each agent on your Mac, whether
-  Perch's hooks are in, whether events are arriving, and offers Repair Hooks
-  when they aren't. Open it again any time from the gear menu: Setup Guide….
-- **Answer permission prompts from the Mac.** A session's row shows Allow and
-  Deny when its agent is waiting on you. Or turn on the ⌃⌥⌘A shortcut in
-  Settings to answer from a small panel, from the keyboard. For Claude, you
-  can add a message to a deny, so Claude knows what to do instead.
-- **Unread alerts in the dropdown.** Perch keeps the alerts it posted in
-  the last day in a short "unread alerts" list, so an alert you missed is
-  still there after Notification Center lets it go. Opening the session
-  marks it read.
-- **"Also edited by".** A Claude row notes when another live Claude session
-  edited the same file in the last 30 minutes. It only tells you; it blocks
-  nothing.
-- **Group the fleet window by repository.** A new button groups sessions by
-  git repo, with worktrees under their repo. A finished session shows its
-  checkout's uncommitted changes, with Open Changes and Open PR.
-- **Usage in the menu bar.** Optionally show how close you are to a limit
-  right in the menu bar. Scripts can read the same figures with
-  `perch-report usage --json`.
-- **Quieter, clearer alerts.** Optionally skip "finished" alerts for Claude
-  replies that ran no tools, play a sound when an agent needs you, and see
-  the agent's mark on Mac banners.
-- **Keep awake stands down on low battery.** "Keep Mac awake" now lets the Mac
-  sleep in Low Power Mode, or on battery below a charge you choose (20% by
-  default), and holds again once that clears.
+- **The dropdown groups sessions by repository.** Sessions now sit under
+  their git repo, with plain folders under "Other", the same way the fleet
+  window groups them. It's on by default; the small folder icon at the top
+  of the dropdown turns it off and on. If you had turned grouping off, it
+  stays off. To find each session's repo, Perch runs a quick read-only git
+  check when a new folder appears, never when the dropdown opens.
 
 ### Fixed
-- **Installing Perch no longer rewrites other tools' settings files.** Perch
-  now edits only its own entries, leaving your keys, order and formatting
-  as they were.
-- **Usage checks back off when a service says "slow down",** instead of
-  retrying on every tick.
-- **No repeat alerts after a restart,** or when macOS drops file events for
-  Codex sessions.
-- **Agent support updates:** Amp's new options and npm installs; Devin's
-  Homebrew installs and new commands; OpenCode sessions that move or come
-  back from the archive; Droid, Cursor and Muse refuse input in more cases
-  where it couldn't be delivered safely; Antigravity's resume options.
+- **Alerts stay in step everywhere.** Marking an alert read or clearing it
+  in the dropdown now clears it in the fleet window too, and takes its
+  "finished" banner out of Notification Center. Clearing a Perch banner in
+  Notification Center marks its alert read in Perch.
+- **The lock-screen card comes back for your next message.** When your
+  agents go idle, the card now stays for 10 minutes showing idle, so a
+  follow-up message turns the same card back to "working" instead of
+  leaving you with no card.
+- **No more piles of stale lock-screen cards.** If the Mac started a card it
+  can't update (the iPhone app was in the background), it no longer starts
+  another one on top every hour. Cards for an agent that needs you still
+  start.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.178/Perch-0.5.178.zip" length="33988591" type="application/octet-stream" sparkle:edSignature="6N7Hlwq9aGAFULZA6f94nqjIW4gOdwUqlsYUAy5a1M6KbcFBKdVswnvieKj3Iu/P9OgtqjHFSbs8jS7XXLFEBA=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.179/Perch-0.5.179.zip" length="34034713" type="application/octet-stream" sparkle:edSignature="7JGMO/gDyvpWVllu3a5yESTMcFk4K84/0jwnmsUMKjo1gc9sjLcTIY3rgpM3fcmJ0qucIX8bcJgNHHOIOZ5+AA=="/>
         </item>
     </channel>
 </rss>
