@@ -3,35 +3,56 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.177</title>
-            <pubDate>Wed, 02 Dec 2026 17:59:35 +0530</pubDate>
-            <sparkle:version>211</sparkle:version>
-            <sparkle:shortVersionString>0.5.177</sparkle:shortVersionString>
+            <title>0.5.178</title>
+            <pubDate>Fri, 04 Dec 2026 15:07:04 +0530</pubDate>
+            <sparkle:version>212</sparkle:version>
+            <sparkle:shortVersionString>0.5.178</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Added
-- **Private alerts.** A new setting keeps what your agents are doing off your
-  phone's notifications. With it on, an alert says only the agent, what
-  happened and the project, like "Claude needs you in perch-app". The
-  question, command, plan or summary never leaves your Mac in a notification.
-  Open Perch on your iPhone to see the full text. A private alert offers Deny
-  but not Allow, so you never approve a command you haven't seen. Off by
-  default.
-- **Pull requests and checks on every agent's row.** Turn on "Show pull
-  requests and checks" in Settings → Menu Bar, and each session shows its
-  branch's PR and whether its checks pass, using the `gh` you're already
-  signed in to. Before, only Claude sessions showed a PR. Off by default.
-- **Devin questions and plans need you.** When Devin asks you a question or
-  proposes a plan, its row says it needs you, on the Mac, iPhone and watch.
+- **A setup guide in one window.** First run is now one window with steps
+  down the side (Welcome, Alerts, Check agents, iPhone, Done) instead of
+  three pop-ups. "Check agents" shows, for each agent on your Mac, whether
+  Perch's hooks are in, whether events are arriving, and offers Repair Hooks
+  when they aren't. Open it again any time from the gear menu: Setup Guide….
+- **Answer permission prompts from the Mac.** A session's row shows Allow and
+  Deny when its agent is waiting on you. Or turn on the ⌃⌥⌘A shortcut in
+  Settings to answer from a small panel, from the keyboard. For Claude, you
+  can add a message to a deny, so Claude knows what to do instead.
+- **Unread alerts in the dropdown.** Perch keeps the alerts it posted in
+  the last day in a short "unread alerts" list, so an alert you missed is
+  still there after Notification Center lets it go. Opening the session
+  marks it read.
+- **"Also edited by".** A Claude row notes when another live Claude session
+  edited the same file in the last 30 minutes. It only tells you; it blocks
+  nothing.
+- **Group the fleet window by repository.** A new button groups sessions by
+  git repo, with worktrees under their repo. A finished session shows its
+  checkout's uncommitted changes, with Open Changes and Open PR.
+- **Usage in the menu bar.** Optionally show how close you are to a limit
+  right in the menu bar. Scripts can read the same figures with
+  `perch-report usage --json`.
+- **Quieter, clearer alerts.** Optionally skip "finished" alerts for Claude
+  replies that ran no tools, play a sound when an agent needs you, and see
+  the agent's mark on Mac banners.
+- **Keep awake stands down on low battery.** "Keep Mac awake" now lets the Mac
+  sleep in Low Power Mode, or on battery below a charge you choose (20% by
+  default), and holds again once that clears.
 
 ### Fixed
-- **OpenCode context shows how full the context window is,** not the
-  session's running total.
-- **OpenCode questions the phone can't answer correctly stay on the Mac.** A
-  multiple-choice question with limits the phone can't enforce is no longer
-  offered there.
+- **Installing Perch no longer rewrites other tools' settings files.** Perch
+  now edits only its own entries, leaving your keys, order and formatting
+  as they were.
+- **Usage checks back off when a service says "slow down",** instead of
+  retrying on every tick.
+- **No repeat alerts after a restart,** or when macOS drops file events for
+  Codex sessions.
+- **Agent support updates:** Amp's new options and npm installs; Devin's
+  Homebrew installs and new commands; OpenCode sessions that move or come
+  back from the archive; Droid, Cursor and Muse refuse input in more cases
+  where it couldn't be delivered safely; Antigravity's resume options.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.177/Perch-0.5.177.zip" length="32120081" type="application/octet-stream" sparkle:edSignature="8b0GugVd70Fz62vmHsH6I+lI/nK1Gbf/hjEycnrnbkhRr5/9s+BMWCKFqK1aicqCNh8uIyihJnGKntSO/XZbDw=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.178/Perch-0.5.178.zip" length="33988591" type="application/octet-stream" sparkle:edSignature="6N7Hlwq9aGAFULZA6f94nqjIW4gOdwUqlsYUAy5a1M6KbcFBKdVswnvieKj3Iu/P9OgtqjHFSbs8jS7XXLFEBA=="/>
         </item>
     </channel>
 </rss>
