@@ -3,35 +3,27 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.179</title>
-            <pubDate>Fri, 04 Dec 2026 20:37:26 +0530</pubDate>
-            <sparkle:version>213</sparkle:version>
-            <sparkle:shortVersionString>0.5.179</sparkle:shortVersionString>
+            <title>0.5.180</title>
+            <pubDate>Fri, 04 Dec 2026 23:09:50 +0530</pubDate>
+            <sparkle:version>214</sparkle:version>
+            <sparkle:shortVersionString>0.5.180</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Added
-- **The dropdown groups sessions by repository.** Sessions now sit under
-  their git repo, with plain folders under "Other", the same way the fleet
-  window groups them. It's on by default; the small folder icon at the top
-  of the dropdown turns it off and on. If you had turned grouping off, it
-  stays off. To find each session's repo, Perch runs a quick read-only git
-  check when a new folder appears, never when the dropdown opens.
+            <description sparkle:format="markdown"><![CDATA[### Fixed
+- **The menu bar label fits beside the notch.** A long project name is now
+  shortened in the middle, so both ends stay readable. On a MacBook with a
+  notch, when the label won't fit, Perch drops the task text, then the
+  project name, down to the icon and a count, and grows back once there's
+  room. The "+N" count of other running agents now shows at every size.
 
-### Fixed
-- **Alerts stay in step everywhere.** Marking an alert read or clearing it
-  in the dropdown now clears it in the fleet window too, and takes its
-  "finished" banner out of Notification Center. Clearing a Perch banner in
-  Notification Center marks its alert read in Perch.
-- **The lock-screen card comes back for your next message.** When your
-  agents go idle, the card now stays for 10 minutes showing idle, so a
-  follow-up message turns the same card back to "working" instead of
-  leaving you with no card.
-- **No more piles of stale lock-screen cards.** If the Mac started a card it
-  can't update (the iPhone app was in the background), it no longer starts
-  another one on top every hour. Cards for an agent that needs you still
-  start.
+### Changed
+- **Better support diagnostics.** Collect Diagnostics… now includes a short
+  record of each iPhone and Apple Watch connection: when it connected, how
+  long it lasted, and why it ended or was refused. It holds no keys, names,
+  addresses or session text, so it's safe to send us when something won't
+  connect.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.179/Perch-0.5.179.zip" length="34034713" type="application/octet-stream" sparkle:edSignature="7JGMO/gDyvpWVllu3a5yESTMcFk4K84/0jwnmsUMKjo1gc9sjLcTIY3rgpM3fcmJ0qucIX8bcJgNHHOIOZ5+AA=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.180/Perch-0.5.180.zip" length="34221421" type="application/octet-stream" sparkle:edSignature="4QgJ35ifmTj4+L1XoKa0DngUWHU3N0atIY9G0nDt3+tnndVNsFDwvRtQC79JCXVjejcm6MYReUuUMSUhPjWbDQ=="/>
         </item>
     </channel>
 </rss>
