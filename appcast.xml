@@ -3,27 +3,27 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.180</title>
-            <pubDate>Fri, 04 Dec 2026 23:09:50 +0530</pubDate>
-            <sparkle:version>214</sparkle:version>
-            <sparkle:shortVersionString>0.5.180</sparkle:shortVersionString>
+            <title>0.5.181</title>
+            <pubDate>Sat, 05 Dec 2026 11:36:28 +0530</pubDate>
+            <sparkle:version>215</sparkle:version>
+            <sparkle:shortVersionString>0.5.181</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Fixed
-- **The menu bar label fits beside the notch.** A long project name is now
-  shortened in the middle, so both ends stay readable. On a MacBook with a
-  notch, when the label won't fit, Perch drops the task text, then the
-  project name, down to the icon and a count, and grows back once there's
-  room. The "+N" count of other running agents now shows at every size.
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- **Keep Mac awake stays on while plugged in, even in Low Power Mode.** On a
+  laptop on its charger, and on a Mac with no battery (Mac mini, Studio, Pro,
+  iMac), Low Power Mode no longer lets the Mac sleep while agents work. On
+  battery, it still pauses as before.
+- **Reporting a problem asks for both reports.** Collect Diagnostics… and the
+  support note in Settings now also ask for the iPhone's Copy diagnostics
+  (Settings → Connection check), if you use the iPhone app.
 
-### Changed
-- **Better support diagnostics.** Collect Diagnostics… now includes a short
-  record of each iPhone and Apple Watch connection: when it connected, how
-  long it lasted, and why it ended or was refused. It holds no keys, names,
-  addresses or session text, so it's safe to send us when something won't
-  connect.
+### Fixed
+- **The lock-screen card returns sooner after your agents finish.** If the
+  iPhone took a while to report a card had ended, Perch could wait a full hour
+  before showing a new one. It now counts from when the card actually ended.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.180/Perch-0.5.180.zip" length="34221421" type="application/octet-stream" sparkle:edSignature="4QgJ35ifmTj4+L1XoKa0DngUWHU3N0atIY9G0nDt3+tnndVNsFDwvRtQC79JCXVjejcm6MYReUuUMSUhPjWbDQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.181/Perch-0.5.181.zip" length="34258224" type="application/octet-stream" sparkle:edSignature="rqJEWhsNzFXiYJicX9pWEwLECF3xicla/s1ULpcNK/od8iqUx7qSjDnhxg+ETd6+c6dCy1ftRCD/ddZ4kqVUAQ=="/>
         </item>
     </channel>
 </rss>
