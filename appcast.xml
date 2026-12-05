@@ -3,27 +3,30 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.181</title>
-            <pubDate>Sat, 05 Dec 2026 11:36:28 +0530</pubDate>
-            <sparkle:version>215</sparkle:version>
-            <sparkle:shortVersionString>0.5.181</sparkle:shortVersionString>
+            <title>0.5.182</title>
+            <pubDate>Sat, 05 Dec 2026 13:16:42 +0530</pubDate>
+            <sparkle:version>216</sparkle:version>
+            <sparkle:shortVersionString>0.5.182</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Changed
-- **Keep Mac awake stays on while plugged in, even in Low Power Mode.** On a
-  laptop on its charger, and on a Mac with no battery (Mac mini, Studio, Pro,
-  iMac), Low Power Mode no longer lets the Mac sleep while agents work. On
-  battery, it still pauses as before.
-- **Reporting a problem asks for both reports.** Collect Diagnostics… and the
-  support note in Settings now also ask for the iPhone's Copy diagnostics
-  (Settings → Connection check), if you use the iPhone app.
+            <description sparkle:format="markdown"><![CDATA[### Added
+- **Cursor: running sub-agents show under their session.** When a Cursor
+  Task starts sub-agents, each one still working is listed on the parent row
+  with its latest step.
+- **Droid: your session title shows on the row.** A title you set with
+  /rename now appears on the session's row.
 
 ### Fixed
-- **The lock-screen card returns sooner after your agents finish.** If the
-  iPhone took a while to report a card had ended, Perch could wait a full hour
-  before showing a new one. It now counts from when the card actually ended.
+- **Devin sessions stay on the list with Devin's background process.** Since
+  Devin moved sessions into a shared background process, they could drop off
+  Perch. They now stay listed while they're open. Devin no longer says which
+  terminal each session is in, so replying and Stop from Perch are turned off
+  for these sessions, and the row explains why. Start a session with
+  `--process-model=in-process` to keep replies from Perch.
+- **Cursor: a failed tool reads "failed"** instead of staying on "running".
+- **Droid: /compact no longer turns a finished session back to idle.**
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.181/Perch-0.5.181.zip" length="34258224" type="application/octet-stream" sparkle:edSignature="rqJEWhsNzFXiYJicX9pWEwLECF3xicla/s1ULpcNK/od8iqUx7qSjDnhxg+ETd6+c6dCy1ftRCD/ddZ4kqVUAQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.182/Perch-0.5.182.zip" length="34358421" type="application/octet-stream" sparkle:edSignature="oLfJ8MpzPa87/El73hIBBOUok2MPW9MRplOVeQ2iHxyAONF8myfuWcwp/YLk/TVLGHfqy6CkrI6j+k34eW+fDA=="/>
         </item>
     </channel>
 </rss>
