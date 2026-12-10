@@ -3,30 +3,52 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.182</title>
-            <pubDate>Sat, 05 Dec 2026 13:16:42 +0530</pubDate>
-            <sparkle:version>216</sparkle:version>
-            <sparkle:shortVersionString>0.5.182</sparkle:shortVersionString>
+            <title>0.5.183</title>
+            <pubDate>Thu, 10 Dec 2026 09:24:22 +0530</pubDate>
+            <sparkle:version>217</sparkle:version>
+            <sparkle:shortVersionString>0.5.183</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Added
-- **Cursor: running sub-agents show under their session.** When a Cursor
-  Task starts sub-agents, each one still working is listed on the parent row
-  with its latest step.
-- **Droid: your session title shows on the row.** A title you set with
-  /rename now appears on the session's row.
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- **Each phone and Apple Watch now has its own key to your Mac.** Pairing
+  moves to per-device keys by itself, with nothing to do: once the Perch app
+  on your iPhone updates, it switches over without a rescan and you get a
+  notification naming it. Settings → Companion lists every paired device, and
+  you can unpair one without touching the others. Phones already paired keep
+  working while they wait for their app update. Pairing a new phone needs the
+  latest Perch app; on Android that comes with its next update.
+
+### Added
+- **Your iPhone can find your Mac over Tailscale with one tap.** If your Mac
+  has Tailscale and your iPhone has no remote address yet, Perch on the iPhone
+  offers "Use Tailscale" when it can't find your Mac on Wi-Fi. Needs iPhone
+  app 1.0.43.
+- **Remote access follows your Mac's port.** If Perch on your Mac has to
+  listen on a different port, a paired iPhone updates its remote address by
+  itself, with no rescan.
+- **OpenCode: a retry shows a countdown.** A session waiting to retry a failed
+  model call says so, instead of looking like it's running, and a finished
+  turn shows how many lines it changed.
+- **Cursor: rows show how many lines the agent changed**, as Claude, Codex and
+  OpenCode rows do.
+- **Devin: the row says "Compacting context…"** while Devin compacts.
 
 ### Fixed
-- **Devin sessions stay on the list with Devin's background process.** Since
-  Devin moved sessions into a shared background process, they could drop off
-  Perch. They now stay listed while they're open. Devin no longer says which
-  terminal each session is in, so replying and Stop from Perch are turned off
-  for these sessions, and the row explains why. Start a session with
-  `--process-model=in-process` to keep replies from Perch.
-- **Cursor: a failed tool reads "failed"** instead of staying on "running".
-- **Droid: /compact no longer turns a finished session back to idle.**
+- **Claude: a finished background session no longer shows "Needs you".** An
+  hour after a background session finished its turn, it could turn into a
+  "Needs you" alert, also after you attached to it and typed `/exit`.
+- **Devin: Allow and Deny stay on the row** while another of its permission
+  dialogs is open.
+- **Droid: each run of a `/loop` no longer reads "finished" or chimes.** The
+  row stays idle with "Loop run finished".
+- **Antigravity: the desktop app's sessions now say "finished",** and a
+  sub-agent no longer adds a second, nameless row. A quota that Antigravity
+  turns off no longer shows a bar, and your plan no longer flickers.
+- **Muse: a terminal session that opened a side chat stays on the list.**
+- **Cursor: the usage alert names the weekly pool correctly** on a unified
+  account.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.182/Perch-0.5.182.zip" length="34358421" type="application/octet-stream" sparkle:edSignature="oLfJ8MpzPa87/El73hIBBOUok2MPW9MRplOVeQ2iHxyAONF8myfuWcwp/YLk/TVLGHfqy6CkrI6j+k34eW+fDA=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.183/Perch-0.5.183.zip" length="35913897" type="application/octet-stream" sparkle:edSignature="U5PY4LPXathCtiOt9AFv/ZknAl0BvaqpFxZ+e4/U34Hhh5JuGcfPWhuJC2iacIfcZVBPVAzDvVlU7VyHTa36BQ=="/>
         </item>
     </channel>
 </rss>
