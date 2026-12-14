@@ -3,21 +3,20 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.185</title>
-            <pubDate>Mon, 14 Dec 2026 16:03:43 +0530</pubDate>
-            <sparkle:version>219</sparkle:version>
-            <sparkle:shortVersionString>0.5.185</sparkle:shortVersionString>
+            <title>0.5.186</title>
+            <pubDate>Mon, 14 Dec 2026 17:29:23 +0530</pubDate>
+            <sparkle:version>220</sparkle:version>
+            <sparkle:shortVersionString>0.5.186</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Added
-- **Your iPhone's usage widgets stay up to date without opening the app.**
-  When your usage changes, Perch on your Mac sends your iPhone a silent,
-  encrypted update, and the widgets refresh on their own: soon after a limit
-  crosses 80% or 90%, and at most a few times an hour otherwise. Only your
-  paired iPhone can read it. Needs Perch for iPhone 1.0.47, which also brings
-  redesigned usage widgets.
+- **Perch usage widgets for your Mac.** Add them to the desktop or
+  Notification Center: right-click the desktop → Edit Widgets…, search for
+  Perch. Small, medium and large sizes, in Bars or Rings style, showing how
+  close each agent is to its limits and when they reset. Right-click a widget →
+  Edit to pick one agent or "Closest to limit". Needs macOS 14 or later.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.185/Perch-0.5.185.zip" length="36442751" type="application/octet-stream" sparkle:edSignature="UQy2M+hNdVIvaFMjvFpXewWFgQxQSs877cOMeurbHGEk60nzGtXmDj5vJQqUQ0b7K2kwnP/GzxDwSAuqGOOPBg=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.186/Perch-0.5.186.zip" length="36899435" type="application/octet-stream" sparkle:edSignature="lyBKDkGekh8MonHOwV4GZ+Gz4lND3foVa/WLQKXLyeSctzkWe5KFXUMwOdU8aG/hVitoQWFeQTDfleHZpcYVAQ=="/>
         </item>
     </channel>
 </rss>
