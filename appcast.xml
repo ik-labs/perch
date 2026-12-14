@@ -3,27 +3,21 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.184</title>
-            <pubDate>Fri, 11 Dec 2026 20:37:40 +0530</pubDate>
-            <sparkle:version>218</sparkle:version>
-            <sparkle:shortVersionString>0.5.184</sparkle:shortVersionString>
+            <title>0.5.185</title>
+            <pubDate>Mon, 14 Dec 2026 16:03:43 +0530</pubDate>
+            <sparkle:version>219</sparkle:version>
+            <sparkle:shortVersionString>0.5.185</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Fixed
-- **Clicking a session in VS Code, Cursor or Windsurf brings that editor
-  forward.** If you opened the editor from iTerm2 or Warp (for example with
-  `code .`), Perch used to jump to that terminal instead, or open a new
-  terminal window. Sessions in an editor also no longer offer an inline
-  reply, which could land in the wrong place.
-- **Codex conversations on your phone no longer start with Codex's setup
-  text.** The block Codex adds for itself (environment, AGENTS.md
-  instructions, sub-agent reports) no longer shows as if you had typed it.
-- **Replying to or stopping Codex from your phone checks with Codex first.**
-  If Codex is waiting on a question, the reply isn't sent into the middle of
-  it.
-- **Devin's context compaction no longer shows up as a Claude Code row.**
+            <description sparkle:format="markdown"><![CDATA[### Added
+- **Your iPhone's usage widgets stay up to date without opening the app.**
+  When your usage changes, Perch on your Mac sends your iPhone a silent,
+  encrypted update, and the widgets refresh on their own: soon after a limit
+  crosses 80% or 90%, and at most a few times an hour otherwise. Only your
+  paired iPhone can read it. Needs Perch for iPhone 1.0.47, which also brings
+  redesigned usage widgets.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.184/Perch-0.5.184.zip" length="35958308" type="application/octet-stream" sparkle:edSignature="na6aXcDBEbNQhiKdUU4w0u9A7sYsZlBq4pFzYloEjjjrXUnxArv3R7GaGNKXXjQTpeNC/fb2tjwkZLnIcy+MDA=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.185/Perch-0.5.185.zip" length="36442751" type="application/octet-stream" sparkle:edSignature="UQy2M+hNdVIvaFMjvFpXewWFgQxQSs877cOMeurbHGEk60nzGtXmDj5vJQqUQ0b7K2kwnP/GzxDwSAuqGOOPBg=="/>
         </item>
     </channel>
 </rss>
