@@ -3,20 +3,33 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.186</title>
-            <pubDate>Mon, 14 Dec 2026 17:29:23 +0530</pubDate>
-            <sparkle:version>220</sparkle:version>
-            <sparkle:shortVersionString>0.5.186</sparkle:shortVersionString>
+            <title>0.5.187</title>
+            <pubDate>Mon, 14 Dec 2026 21:08:16 +0530</pubDate>
+            <sparkle:version>221</sparkle:version>
+            <sparkle:shortVersionString>0.5.187</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Added
-- **Perch usage widgets for your Mac.** Add them to the desktop or
-  Notification Center: right-click the desktop → Edit Widgets…, search for
-  Perch. Small, medium and large sizes, in Bars or Rings style, showing how
-  close each agent is to its limits and when they reset. Right-click a widget →
-  Edit to pick one agent or "Closest to limit". Needs macOS 14 or later.
+- **A session's pull request gets its own line on its row.** With "Show pull
+  requests and checks" on (Settings → Menu Bar), a session on a branch with a
+  pull request shows its number, title and status under the row, and ↗ opens
+  it in one click. The status is coloured only when the pull request needs
+  you: failing checks, conflicts or changes requested. The model, effort,
+  context and cost line is no longer cut short by it. The fleet window shows
+  the same line.
+- **Alerts when a pull request needs you**, on the Mac and on your iPhone:
+  checks failed, changes requested, or conflicts. One alert per pull request,
+  not per session. Turn it off with "Alert when a pull request needs you". The
+  pull request's title and link never go in a push.
+
+### Fixed
+- Your iPhone's usage widgets get their background updates more reliably: the
+  Mac sends at most two an hour and keeps that limit across restarts, and Apple
+  may hold an update for up to 20 minutes for a phone that is asleep instead of
+  dropping it.
+- `opencode run` no longer shows a row or sends an alert.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.186/Perch-0.5.186.zip" length="36899435" type="application/octet-stream" sparkle:edSignature="lyBKDkGekh8MonHOwV4GZ+Gz4lND3foVa/WLQKXLyeSctzkWe5KFXUMwOdU8aG/hVitoQWFeQTDfleHZpcYVAQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.187/Perch-0.5.187.zip" length="37764296" type="application/octet-stream" sparkle:edSignature="jRcHBZ+JqzG3YtHpS4ZJm1EgIev4RCXIxfLxUByPPXOWRLK7GNwJOLQmJEez6Kca7ro12/zyTLXpmPLZ4MKyAw=="/>
         </item>
     </channel>
 </rss>
