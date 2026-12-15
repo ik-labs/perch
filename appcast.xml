@@ -3,33 +3,43 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.187</title>
-            <pubDate>Mon, 14 Dec 2026 21:08:16 +0530</pubDate>
-            <sparkle:version>221</sparkle:version>
-            <sparkle:shortVersionString>0.5.187</sparkle:shortVersionString>
+            <title>0.5.188</title>
+            <pubDate>Tue, 15 Dec 2026 19:59:24 +0530</pubDate>
+            <sparkle:version>222</sparkle:version>
+            <sparkle:shortVersionString>0.5.188</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Added
-- **A session's pull request gets its own line on its row.** With "Show pull
-  requests and checks" on (Settings → Menu Bar), a session on a branch with a
-  pull request shows its number, title and status under the row, and ↗ opens
-  it in one click. The status is coloured only when the pull request needs
-  you: failing checks, conflicts or changes requested. The model, effort,
-  context and cost line is no longer cut short by it. The fleet window shows
-  the same line.
-- **Alerts when a pull request needs you**, on the Mac and on your iPhone:
-  checks failed, changes requested, or conflicts. One alert per pull request,
-  not per session. Turn it off with "Alert when a pull request needs you". The
-  pull request's title and link never go in a push.
+            <description sparkle:format="markdown"><![CDATA[### Changed
+- **Perch now listens on port 24888 for your iPhone, and still answers on
+  51888.** 51888 sits in the range macOS hands out to other apps, so another
+  app could take it and the phone couldn't connect over Tailscale until you
+  rescanned the QR code. Paired phones now follow the Mac's real port on their
+  next Wi-Fi connection, with no rescan. If your tailnet rules or firewall only
+  allow 51888, allow 24888 too before you update.
 
 ### Fixed
-- Your iPhone's usage widgets get their background updates more reliably: the
-  Mac sends at most two an hour and keeps that limit across restarts, and Apple
-  may hold an update for up to 20 minutes for a phone that is asleep instead of
-  dropping it.
-- `opencode run` no longer shows a row or sends an alert.
+- **Codex, Devin and Muse no longer leave their terminal blank for up to 45 s
+  while you're at the Mac.** These agents show nothing while Perch holds an
+  approval for your phone. Now, at the Mac, Perch holds it for 10 s (answer
+  from the notification or the row's buttons), then the agent shows its own
+  prompt. Your phone still gets 45 s when the screen is locked or nobody is at
+  the Mac, and the hold is released as soon as you come back.
+- The iPhone's lock-screen countdown for an approval now matches the time the
+  Mac actually gives it.
+- **Devin sessions run by Devin's background daemon** can now be stopped and
+  replied to from Perch. A reply waits while Devin is working, because it
+  would cut off the running answer. A daemon session nobody has open no
+  longer counts as live.
+- **A Claude session in herdr inside tmux** is stopped and replied to through
+  herdr, at its own pane. Before, Stop could reach whichever herdr pane had
+  focus. When Perch can't tell which pane it is, it refuses.
+- **Cursor sub-agents** stay under their parent: no extra spinning row for each
+  one, a background sub-agent stays on the row after the main chat stops, and
+  Stats no longer counts each sub-agent as a session.
+- A help line under "Quiet Claude's own phone alerts while I'm at this Mac"
+  explains how to get one phone alert instead of two.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.187/Perch-0.5.187.zip" length="37764296" type="application/octet-stream" sparkle:edSignature="jRcHBZ+JqzG3YtHpS4ZJm1EgIev4RCXIxfLxUByPPXOWRLK7GNwJOLQmJEez6Kca7ro12/zyTLXpmPLZ4MKyAw=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.188/Perch-0.5.188.zip" length="38197021" type="application/octet-stream" sparkle:edSignature="uZ7tAYLht2dZ6OgdqHrqVJEx1jumYKhTr7V5C7yLVmRJFgNXpgvvDjwwXvlistQsNSV/xJ+1JMbsIT6eDuCbCQ=="/>
         </item>
     </channel>
 </rss>
