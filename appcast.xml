@@ -3,43 +3,33 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.188</title>
-            <pubDate>Tue, 15 Dec 2026 19:59:24 +0530</pubDate>
-            <sparkle:version>222</sparkle:version>
-            <sparkle:shortVersionString>0.5.188</sparkle:shortVersionString>
+            <title>0.5.189</title>
+            <pubDate>Wed, 16 Dec 2026 10:48:26 +0530</pubDate>
+            <sparkle:version>223</sparkle:version>
+            <sparkle:shortVersionString>0.5.189</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Changed
-- **Perch now listens on port 24888 for your iPhone, and still answers on
-  51888.** 51888 sits in the range macOS hands out to other apps, so another
-  app could take it and the phone couldn't connect over Tailscale until you
-  rescanned the QR code. Paired phones now follow the Mac's real port on their
-  next Wi-Fi connection, with no rescan. If your tailnet rules or firewall only
-  allow 51888, allow 24888 too before you update.
-
-### Fixed
-- **Codex, Devin and Muse no longer leave their terminal blank for up to 45 s
-  while you're at the Mac.** These agents show nothing while Perch holds an
-  approval for your phone. Now, at the Mac, Perch holds it for 10 s (answer
-  from the notification or the row's buttons), then the agent shows its own
-  prompt. Your phone still gets 45 s when the screen is locked or nobody is at
-  the Mac, and the hold is released as soon as you come back.
-- The iPhone's lock-screen countdown for an approval now matches the time the
-  Mac actually gives it.
-- **Devin sessions run by Devin's background daemon** can now be stopped and
-  replied to from Perch. A reply waits while Devin is working, because it
-  would cut off the running answer. A daemon session nobody has open no
-  longer counts as live.
-- **A Claude session in herdr inside tmux** is stopped and replied to through
-  herdr, at its own pane. Before, Stop could reach whichever herdr pane had
-  focus. When Perch can't tell which pane it is, it refuses.
-- **Cursor sub-agents** stay under their parent: no extra spinning row for each
-  one, a background sub-agent stays on the row after the main chat stops, and
-  Stats no longer counts each sub-agent as a session.
-- A help line under "Quiet Claude's own phone alerts while I'm at this Mac"
-  explains how to get one phone alert instead of two.
+            <description sparkle:format="markdown"><![CDATA[### Added
+- **"Wait for my phone or watch"** (Settings → Notifications): how long a
+  permission request waits for your iPhone or Apple Watch while nobody is at
+  the Mac — 45 seconds, 2, 5, 10 or 30 minutes. It applies only when the screen
+  is locked, another user is at the console, or the Mac has been idle with the
+  notification on screen; at the Mac nothing changes, and coming back hands the
+  request to the agent's own prompt within a second. When the wait runs out
+  the request goes back to the agent's prompt; it is never approved on its
+  own. Claude, Codex and Devin wait up to 30 minutes, OpenCode at least 5, and
+  Muse keeps 45 seconds. **Codex:** the first time you choose more than 45
+  seconds, re-trust Perch's hook in Codex's `/hooks`, or Allow and Deny stop
+  reaching Codex. Sessions started before the change may still give up after
+  about a minute.
+- **A "Claude + Codex" usage widget** on the Mac desktop, laid out like the
+  usage card: both providers' 5-hour and weekly bars, coloured by level, with a
+  mark for how much of each window has gone, the time to each reset, and a pace
+  line when you're using a limit faster than its window. The Mac now sends each
+  window's length with its background usage updates, so the iPhone widget
+  keeps the mark and pace line between app launches.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.188/Perch-0.5.188.zip" length="38197021" type="application/octet-stream" sparkle:edSignature="uZ7tAYLht2dZ6OgdqHrqVJEx1jumYKhTr7V5C7yLVmRJFgNXpgvvDjwwXvlistQsNSV/xJ+1JMbsIT6eDuCbCQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.189/Perch-0.5.189.zip" length="38375445" type="application/octet-stream" sparkle:edSignature="SU96A7vAmaO44D1yQrrvL0VXg/OiIxkMjfkDGLU3jrpUliA/JlsH0VvOoEM/O5sRHXFvSBGZhh2xAdNbm/KKCQ=="/>
         </item>
     </channel>
 </rss>
