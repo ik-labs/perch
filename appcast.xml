@@ -3,33 +3,20 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.189</title>
-            <pubDate>Wed, 16 Dec 2026 10:48:26 +0530</pubDate>
-            <sparkle:version>223</sparkle:version>
-            <sparkle:shortVersionString>0.5.189</sparkle:shortVersionString>
+            <title>0.5.190</title>
+            <pubDate>Wed, 16 Dec 2026 12:51:44 +0530</pubDate>
+            <sparkle:version>224</sparkle:version>
+            <sparkle:shortVersionString>0.5.190</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Added
-- **"Wait for my phone or watch"** (Settings → Notifications): how long a
-  permission request waits for your iPhone or Apple Watch while nobody is at
-  the Mac — 45 seconds, 2, 5, 10 or 30 minutes. It applies only when the screen
-  is locked, another user is at the console, or the Mac has been idle with the
-  notification on screen; at the Mac nothing changes, and coming back hands the
-  request to the agent's own prompt within a second. When the wait runs out
-  the request goes back to the agent's prompt; it is never approved on its
-  own. Claude, Codex and Devin wait up to 30 minutes, OpenCode at least 5, and
-  Muse keeps 45 seconds. **Codex:** the first time you choose more than 45
-  seconds, re-trust Perch's hook in Codex's `/hooks`, or Allow and Deny stop
-  reaching Codex. Sessions started before the change may still give up after
-  about a minute.
-- **A "Claude + Codex" usage widget** on the Mac desktop, laid out like the
-  usage card: both providers' 5-hour and weekly bars, coloured by level, with a
-  mark for how much of each window has gone, the time to each reset, and a pace
-  line when you're using a limit faster than its window. The Mac now sends each
-  window's length with its background usage updates, so the iPhone widget
-  keeps the mark and pace line between app launches.
+            <description sparkle:format="markdown"><![CDATA[### Fixed
+- The usage widget on the Mac desktop no longer fades while its readings are
+  still current. It dimmed once a reading was 15 minutes old, but when nothing
+  changes it is refreshed only about once an hour, so it looked stale for much
+  of every hour. It now fades after 80 minutes, once updates have really
+  stopped. The "over 15 min ago" age line still shows as before.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.189/Perch-0.5.189.zip" length="38375445" type="application/octet-stream" sparkle:edSignature="SU96A7vAmaO44D1yQrrvL0VXg/OiIxkMjfkDGLU3jrpUliA/JlsH0VvOoEM/O5sRHXFvSBGZhh2xAdNbm/KKCQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.190/Perch-0.5.190.zip" length="38382637" type="application/octet-stream" sparkle:edSignature="4TwdrZpgf4jHEnVIf5c3R0R9oy3ND3Dm8+uwKucH1t/vPD/LnW7rT3HvSeLUUqCEJVzXHSQCKG9eTg6kzrZyBQ=="/>
         </item>
     </channel>
 </rss>
