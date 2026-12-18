@@ -3,20 +3,35 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.190</title>
-            <pubDate>Wed, 16 Dec 2026 12:51:44 +0530</pubDate>
-            <sparkle:version>224</sparkle:version>
-            <sparkle:shortVersionString>0.5.190</sparkle:shortVersionString>
+            <title>0.5.191</title>
+            <pubDate>Fri, 18 Dec 2026 11:52:19 +0530</pubDate>
+            <sparkle:version>225</sparkle:version>
+            <sparkle:shortVersionString>0.5.191</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Fixed
-- The usage widget on the Mac desktop no longer fades while its readings are
-  still current. It dimmed once a reading was 15 minutes old, but when nothing
-  changes it is refreshed only about once an hour, so it looked stale for much
-  of every hour. It now fades after 80 minutes, once updates have really
-  stopped. The "over 15 min ago" age line still shows as before.
+            <description sparkle:format="markdown"><![CDATA[### Added
+- Antigravity usage without a session running. A new setting, "Check
+  Antigravity usage in the background" (off by default), runs agy's own
+  `agy usage --json` about every 12 minutes, so the Antigravity bars stay
+  current on the Mac, iPhone, widgets and watch. It needs agy 1.5.28 or later,
+  sends nothing to the model and uses no quota. When agy is signed out, the
+  Usage strip says so instead of clearing the bars. agy updates some of its own
+  files in `~/.gemini/antigravity-cli` each time it runs.
+- Antigravity CLI rows now show the conversation title, sub-agents while a turn
+  is running, a background-task count, and cost marked "~" when agy says it is
+  an estimate.
+
+### Fixed
+- Antigravity token counts were shown at twice their real value. Perch now uses
+  agy's own context figure.
+- Claude chats run by Raycast Agents are labelled "Raycast Agents" instead of
+  looking like a terminal session named "claude". Clicking the row brings
+  Raycast to the front.
+- A Claude session started with hooks switched off (for example
+  `--setting-sources project`) no longer shows a false "Hooks not firing"
+  warning.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.190/Perch-0.5.190.zip" length="38382637" type="application/octet-stream" sparkle:edSignature="4TwdrZpgf4jHEnVIf5c3R0R9oy3ND3Dm8+uwKucH1t/vPD/LnW7rT3HvSeLUUqCEJVzXHSQCKG9eTg6kzrZyBQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.191/Perch-0.5.191.zip" length="38651880" type="application/octet-stream" sparkle:edSignature="ViBKtybls6c+0urjLyadOuJ5qWf7dBGRB8t0FPNzhhllK3KGJYsAAMCqFd1XKUKapTbX4Pg4OF1F/a/egy/3Cg=="/>
         </item>
     </channel>
 </rss>
