@@ -3,31 +3,29 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.192</title>
-            <pubDate>Fri, 18 Dec 2026 13:35:29 +0530</pubDate>
-            <sparkle:version>226</sparkle:version>
-            <sparkle:shortVersionString>0.5.192</sparkle:shortVersionString>
+            <title>0.5.193</title>
+            <pubDate>Fri, 18 Dec 2026 23:06:35 +0530</pubDate>
+            <sparkle:version>227</sparkle:version>
+            <sparkle:shortVersionString>0.5.193</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Added
-- Codex chats run by Raycast Agents now show as rows, headed "Raycast Agents",
-  with running or idle, model, effort and context. They are view-only: Raycast
-  handles replies, Stop and approvals itself, and clicking the row brings
-  Raycast forward. A chat counts as live while it is still being written to.
+            <description sparkle:format="markdown"><![CDATA[### Fixed
+- Antigravity CLI turns now end as finished, with the finished alert, chime and
+  phone push. agy 1.6 sends one more "working" update just after a turn ends,
+  and Perch took it as a new turn, so the row slipped to idle and the alert was
+  sometimes never sent.
+- "Don't ask again" buttons no longer hide part of the rule they save. A long
+  rule was cut to fit the button, and the part cut could be the broader one (an
+  OpenCode web fetch's `https://site/*`, or a Claude rule's `:*` or `/**`), so
+  the button could grant more than it showed. Now a rule that can't be shown
+  whole isn't offered as "don't ask again"; Allow and Deny are unchanged. On the
+  Mac this applies to notification banners, which fit about 90 characters.
 
 ### Changed
-- Perch no longer sends finished, failed, needs-you or rate-limit alerts for
-  chats run by Raycast Agents (Claude or Codex), so you don't get them twice
-  next to Raycast's own notifications.
-
-### Fixed
-- Codex cost estimates for gpt-6.3-astra, gpt-6.2-astra, gpt-6.2-sol,
-  gpt-6.1-sol and gpt-6.1-terra. These models were missing from the price list,
-  so their rows showed "~$?".
-- gpt-5.6-sol's estimate used its old promotional price. It now uses the list
-  price ($5 / $0.50 / $30 per million input / cached / output tokens).
+- Documentation: Antigravity, OpenCode (1.x and 2.x now described separately)
+  and the provider comparison table were brought up to date.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.192/Perch-0.5.192.zip" length="38652731" type="application/octet-stream" sparkle:edSignature="sFf5CDvAJIpM4kEp3aJ+xusBhtMgBQW8k95oRKMp5BUsnGjzW9EsaYTlJR28nsAiQmCj//3aiBHQpGfJ8il5DQ=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.193/Perch-0.5.193.zip" length="38664547" type="application/octet-stream" sparkle:edSignature="Ps9Uj7fko34u19NYv5kmL/O9tOx8UrwtKWPi6iqBWYUApLyNE78bTjZa2QcBtdGdlH/ZhsSNzGC4ymBRfA2vBw=="/>
         </item>
     </channel>
 </rss>
