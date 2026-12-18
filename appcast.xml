@@ -3,35 +3,31 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.191</title>
-            <pubDate>Fri, 18 Dec 2026 11:52:19 +0530</pubDate>
-            <sparkle:version>225</sparkle:version>
-            <sparkle:shortVersionString>0.5.191</sparkle:shortVersionString>
+            <title>0.5.192</title>
+            <pubDate>Fri, 18 Dec 2026 13:35:29 +0530</pubDate>
+            <sparkle:version>226</sparkle:version>
+            <sparkle:shortVersionString>0.5.192</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <description sparkle:format="markdown"><![CDATA[### Added
-- Antigravity usage without a session running. A new setting, "Check
-  Antigravity usage in the background" (off by default), runs agy's own
-  `agy usage --json` about every 12 minutes, so the Antigravity bars stay
-  current on the Mac, iPhone, widgets and watch. It needs agy 1.5.28 or later,
-  sends nothing to the model and uses no quota. When agy is signed out, the
-  Usage strip says so instead of clearing the bars. agy updates some of its own
-  files in `~/.gemini/antigravity-cli` each time it runs.
-- Antigravity CLI rows now show the conversation title, sub-agents while a turn
-  is running, a background-task count, and cost marked "~" when agy says it is
-  an estimate.
+- Codex chats run by Raycast Agents now show as rows, headed "Raycast Agents",
+  with running or idle, model, effort and context. They are view-only: Raycast
+  handles replies, Stop and approvals itself, and clicking the row brings
+  Raycast forward. A chat counts as live while it is still being written to.
+
+### Changed
+- Perch no longer sends finished, failed, needs-you or rate-limit alerts for
+  chats run by Raycast Agents (Claude or Codex), so you don't get them twice
+  next to Raycast's own notifications.
 
 ### Fixed
-- Antigravity token counts were shown at twice their real value. Perch now uses
-  agy's own context figure.
-- Claude chats run by Raycast Agents are labelled "Raycast Agents" instead of
-  looking like a terminal session named "claude". Clicking the row brings
-  Raycast to the front.
-- A Claude session started with hooks switched off (for example
-  `--setting-sources project`) no longer shows a false "Hooks not firing"
-  warning.
+- Codex cost estimates for gpt-6.3-astra, gpt-6.2-astra, gpt-6.2-sol,
+  gpt-6.1-sol and gpt-6.1-terra. These models were missing from the price list,
+  so their rows showed "~$?".
+- gpt-5.6-sol's estimate used its old promotional price. It now uses the list
+  price ($5 / $0.50 / $30 per million input / cached / output tokens).
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.191/Perch-0.5.191.zip" length="38651880" type="application/octet-stream" sparkle:edSignature="ViBKtybls6c+0urjLyadOuJ5qWf7dBGRB8t0FPNzhhllK3KGJYsAAMCqFd1XKUKapTbX4Pg4OF1F/a/egy/3Cg=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.192/Perch-0.5.192.zip" length="38652731" type="application/octet-stream" sparkle:edSignature="sFf5CDvAJIpM4kEp3aJ+xusBhtMgBQW8k95oRKMp5BUsnGjzW9EsaYTlJR28nsAiQmCj//3aiBHQpGfJ8il5DQ=="/>
         </item>
     </channel>
 </rss>
