@@ -3,29 +3,47 @@
     <channel>
         <title>Perch</title>
         <item>
-            <title>0.5.193</title>
-            <pubDate>Fri, 18 Dec 2026 23:06:35 +0530</pubDate>
-            <sparkle:version>227</sparkle:version>
-            <sparkle:shortVersionString>0.5.193</sparkle:shortVersionString>
+            <title>0.5.194</title>
+            <pubDate>Sat, 19 Dec 2026 15:25:31 +0530</pubDate>
+            <sparkle:version>228</sparkle:version>
+            <sparkle:shortVersionString>0.5.194</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[### Fixed
-- Antigravity CLI turns now end as finished, with the finished alert, chime and
-  phone push. agy 1.6 sends one more "working" update just after a turn ends,
-  and Perch took it as a new turn, so the row slipped to idle and the alert was
-  sometimes never sent.
-- "Don't ask again" buttons no longer hide part of the rule they save. A long
-  rule was cut to fit the button, and the part cut could be the broader one (an
-  OpenCode web fetch's `https://site/*`, or a Claude rule's `:*` or `/**`), so
-  the button could grant more than it showed. Now a rule that can't be shown
-  whole isn't offered as "don't ask again"; Allow and Deny are unchanged. On the
-  Mac this applies to notification banners, which fit about 90 characters.
+            <description sparkle:format="markdown"><![CDATA[### Security
+- Perch no longer lets a project's own git settings start a program. The fleet
+  window and the Storage pane run `git` in the folders agents report, and a
+  hostile repository could make that run its own command (a planted bare
+  repository, a filter or a hook). Every git call now runs in a sandbox that
+  can start nothing else and refuses planted bare repositories. A checkout
+  with a populated submodule or a git filter (git-lfs included) now shows no
+  change line rather than a wrong one.
+- Approvals never offer Allow on something they don't fully show. The Mac
+  banner, row and lock screen offer Allow only on one short line of plain
+  text; anything else is approved from the panel, phone or watch, which show
+  it whole. Codex patches now list every file they touch, and Devin file tools
+  show the path, each marked "(outside the project)" where it is. An approval
+  Perch can't read gets no Allow; Deny always stays.
+- After Unpair All, a removed device is refused during the connection
+  handshake, including one connecting at that moment.
+- A phone on the old shared pairing code no longer accepts a new key it can't
+  verify. It asks you to re-scan the QR on your Mac, and Settings lists the
+  devices still "On the old pairing". The watch follows the phone with no scan.
+  Until it re-scans, the phone works as before.
+- Perch checks the tmux socket folder the way tmux does before sending a reply
+  through it.
+- A transcript with an absurd token count no longer crashes Perch.
+- The companion connection parses a burst of small messages in one pass.
+
+### Added
+- The iPhone can remember a remote address that isn't Tailscale (WireGuard or
+  another VPN), with its port. Both connection reports show each address and
+  port they tried.
 
 ### Changed
-- Documentation: Antigravity, OpenCode (1.x and 2.x now described separately)
-  and the provider comparison table were brought up to date.
+- Documentation: Cursor support re-baselined, and how Cursor's own Remote
+  Control differs from Perch.
 ]]></description>
-            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.193/Perch-0.5.193.zip" length="38664547" type="application/octet-stream" sparkle:edSignature="Ps9Uj7fko34u19NYv5kmL/O9tOx8UrwtKWPi6iqBWYUApLyNE78bTjZa2QcBtdGdlH/ZhsSNzGC4ymBRfA2vBw=="/>
+            <enclosure url="https://github.com/ik-labs/perch/releases/download/v0.5.194/Perch-0.5.194.zip" length="38835871" type="application/octet-stream" sparkle:edSignature="QDw6LQsggIN5O9bxbF5vUjjYc5Itd9sRGHVrCNVSXeDIu9l+eqkYk1Rm2dMxpo+gzvlPwMoEJaaf7tkrdV/PDA=="/>
         </item>
     </channel>
 </rss>
